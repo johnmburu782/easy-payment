@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta  charset="UTF-8">
+    <title>Payroll System</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="container">
+        <h2>Payroll Template</h2>
+        <div class="section">
+            <h3>Employee Info</h3>
+            <input id="name" placeholder="Employee Name">
+            <input placeholder="Employee ID">
+            <input placeholder="Department">
+            <input placeholder="position">
+        </div>
+
+        <div class="section">
+            <h3>Earnings</h3>
+            
+            <table>
+                <tr><th>Description</th><th>Amount(Ksh)</th></tr>
+                <tr><td>Basic salary</td><td><input id="Basic"></td></tr>
+                <tr><td>Overtime</td><td><input id="overtime"></td></tr>
+                <tr><td>Bonus</td><td><input id="bonus"></td></tr>
+                <tr><td>Allowances</td> <td><input id="allowances"></td></tr>
+            </table>
+        </div>
+        <div class="section">
+            <h3>Deductions</h3>
+            <table>
+                <tr><th>Description</th><th>Amount (Ksh)</th></tr>
+                <tr><td>PAYE</td><td><input id="paye"></td></tr>
+                <tr><td>SHAA</td><td><input id="shaa"></td></tr>
+                <tr><td>NSSF</td><td><input id="nssf"></td></tr>
+                <tr><td>Loans</td><td><input id="loans"></td></tr>
+            </table>
+        </div>
+        <button onclick="calculatePayroll()">Calculate Net Pay</button>
+        <h3 id="results">Net Salary: Ksh 0</h3>
+    </div>
+    <script src="script.js"></script>
+    
+    
+</body>
+</html>
